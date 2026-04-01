@@ -1,0 +1,76 @@
+# Welcome to the MyPalletizer Simulation Wiki
+
+This Wiki provides documentation and guidance for the **MyPalletizer 650 M5 Simulation Environment**.
+
+---
+
+## The Simulation Environment
+
+The MyPalletizer Simulation Environment is a **Unity-based framework** designed to support the development, testing, and execution of robotic applications.
+
+It allows users to run the same Python-based control code:
+
+* in simulation
+* on the real robot
+* or both simultaneously
+
+The goal is to provide a **simple and consistent workflow** between simulation and real-world execution.
+
+---
+
+## Tutorials
+
+Guides on how to use the simulation environment.
+
+* Setup and installation
+* Running the simulation
+* Connecting Python control
+
+
+---
+
+## Usage
+
+How to control and interact with the robot.
+
+* Basic robot commands
+* Gripper and suction pump
+* Example workflows
+
+---
+
+## Simulation
+
+Details about the simulation environment.
+
+* Object interaction (pick & place)
+* World setup
+* Limitations of the simulation
+
+---
+
+## Development
+
+Information about extending and modifying the system.
+
+* Unity components
+* Communication (UDP)
+* Adding new features
+
+---
+
+## Research & Applications
+
+This simulation environment can be used for:
+
+* Testing robotic manipulation workflows
+* Developing control algorithms
+* Rapid prototyping without hardware risk
+
+---
+
+## Notes
+
+The simulation uses a **simplified interaction model** and is not intended to provide full physical accuracy.
+
+---
