@@ -45,7 +45,7 @@ Details about the simulation environment.
 
 * Object interaction (pick & place)
 * [World setup](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/World-setup)
-* Limitations of the simulation
+* [Limitations of the simulation](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Limitations-of-the-simulation)
 
 ---
 
