@@ -6,7 +6,7 @@ The simulation is designed for development and testing, not for full physical ac
 
 ---
 
-## 1. Simplified Physics
+## Simplified Physics
 
 - No accurate physics simulation  
 - No realistic mass or inertia  
@@ -16,11 +16,16 @@ Objects do not behave like in the real world.
 
 ---
 
-## 2. Grasping Model
+## Grasping Model
 
 - No real grasping physics  
 - Objects are attached programmatically  
 - No force-based gripping  
+
+Additionally:
+
+- The gripper itself does not physically move or simulate real finger mechanics  
+- There is no verification whether a grasp would actually succeed in reality  
 
 This means:
 
@@ -30,7 +35,19 @@ This means:
 
 ---
 
-## 3. Collision Handling
+## Suction Pump Behavior
+
+- The suction pump is simulated logically only  
+- No pressure or vacuum simulation  
+
+Additionally:
+
+- There is no check whether suction would physically work  
+- Objects can be attached even if it would not be possible in reality  
+
+---
+
+## Collision Handling
 
 - Basic collision detection only  
 - No complex collision response  
@@ -38,7 +55,7 @@ This means:
 
 ---
 
-## 4. No Sensor Simulation
+## No Sensor Simulation
 
 The simulation currently does not include:
 
@@ -48,7 +65,7 @@ All interactions are purely logical.
 
 ---
 
-## 5. No Dynamics / Environment Effects
+## No Dynamics / Environment Effects
 
 - No gravity simulation for objects  
 - No external forces  
@@ -56,7 +73,7 @@ All interactions are purely logical.
 
 ---
 
-## 6. Differences to Real Robot
+## Differences to Real Robot
 
 - Movement timing may differ  
 - No real motor dynamics  
@@ -66,7 +83,7 @@ Behavior in simulation may not exactly match the real robot.
 
 ---
 
-## 7. Networking / Communication
+## Networking / Communication
 
 - Uses UDP communication  
 - No guaranteed delivery  
@@ -74,7 +91,7 @@ Behavior in simulation may not exactly match the real robot.
 
 ---
 
-## 8. Intended Use
+## Intended Use
 
 This simulation is designed for:
 
