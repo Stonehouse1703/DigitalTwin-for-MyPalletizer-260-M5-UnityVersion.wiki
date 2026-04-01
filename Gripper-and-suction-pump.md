@@ -1,0 +1,96 @@
+# End Effector Control (Gripper & Suction Pump)
+
+This page explains how to select and control the end effector of the robot.
+
+The MyPalletizer supports two tools:
+
+- Gripper  
+![Gripper](https://static.elephantrobotics.com/wp-content/uploads/2024/01/1.-myArmAdaptive-Gripper_1-300x200.png)
+- Suction Pump  
+![Suction Pump](https://static.elephantrobotics.com/wp-content/uploads/2024/01/4.-myArmSuction-Pump-2.0_1-1536x1024.png)
+
+
+---
+
+## Selecting the Tool
+
+Before using a tool, you must select it:
+
+```python
+robot.set_end_effector(EndEffector.GRIPPER)
+```
+
+or
+
+```python
+robot.set_end_effector(EndEffector.PUMP)
+```
+
+Valid options are:
+
+- "gripper"
+- "pump"
+
+---
+
+## Gripper Control
+
+After selecting the gripper, you can open and close it:
+
+```python
+robot.set_end_effector("gripper")
+
+robot.set_gripper_state(1, 50)  # close
+robot.set_gripper_state(0, 50)  # open
+```
+
+### Parameters
+
+- `flag`
+  - `1` → close  
+  - `0` → open  
+
+- `speed`
+  - range: `1 – 100`
+
+---
+
+## Suction Pump Control
+
+After selecting the pump, you can enable or disable it:
+
+```python
+robot.set_end_effector("pump")
+
+robot.pump_on()
+robot.pump_off()
+```
+
+---
+
+## Important Notes
+
+- You must select the correct tool before sending commands  
+- Gripper commands only work when the gripper is active  
+- Pump commands only work when the pump is active  
+
+---
+
+## Example
+
+```python
+from mypalletizer import Robot, RobotMode
+from mypalletizer.robot import EndEffector
+
+
+robot = Robot(mode=RobotMode.VIRTUAL)
+
+# Use gripper
+robot.set_end_effector("gripper")
+robot.set_gripper_state(1, 50)
+
+# Switch to pump
+robot.set_end_effector("pump")
+robot.pump_on()
+```
+
