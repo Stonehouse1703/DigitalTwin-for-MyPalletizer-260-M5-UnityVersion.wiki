@@ -33,7 +33,7 @@ Guides on how to use the simulation environment.
 
 How to control and interact with the robot.
 
-* Basic robot commands
+* [Basic robot commands](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-UnityVersion/wiki/Basic-robot-commands)
 * [Gripper and suction pump](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-UnityVersion/wiki/Gripper-and-suction-pump)
 * Example workflows
 
