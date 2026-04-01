@@ -44,7 +44,7 @@ How to control and interact with the robot.
 Details about the simulation environment.
 
 * Object interaction (pick & place)
-* World setup
+* [World setup](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/World-setup)
 * Limitations of the simulation
 
 ---
