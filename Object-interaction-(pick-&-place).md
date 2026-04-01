@@ -97,6 +97,4 @@ This means the system prioritizes simplicity over realism.
 
 For practical usage and examples, see:
 
-👉 **Basic Robot Commands**  
-👉 **End Effector Control**  
-👉 **World Creation**
+[Gripper and suction pump](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Gripper-and-suction-pump)
