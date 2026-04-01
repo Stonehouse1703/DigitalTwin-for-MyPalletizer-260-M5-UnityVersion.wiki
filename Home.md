@@ -54,7 +54,7 @@ Details about the simulation environment.
 Information about extending and modifying the system.
 
 * [Unity components](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Unity-components)
-* Communication (UDP)
+* [Communication (UDP)](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Communication-(UDP))
 * Adding new features
 
 ---
