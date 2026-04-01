@@ -1,6 +1,6 @@
 # Welcome to the MyPalletizer Simulation Wiki
 
-This Wiki provides documentation and guidance for the **MyPalletizer 650 M5 Simulation Environment**.
+This Wiki provides documentation and guidance for the **MyPalletizer 260 M5 Simulation Environment**.
 
 ---
 
