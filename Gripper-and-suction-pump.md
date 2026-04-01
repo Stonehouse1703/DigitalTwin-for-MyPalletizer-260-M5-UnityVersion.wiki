@@ -5,9 +5,10 @@ This page explains how to select and control the end effector of the robot.
 The MyPalletizer supports two tools:
 
 - Gripper  
-![Gripper](https://static.elephantrobotics.com/wp-content/uploads/2024/01/1.-myArmAdaptive-Gripper_1-300x200.png)
+<img src="https://static.elephantrobotics.com/wp-content/uploads/2024/01/1.-myArmAdaptive-Gripper_1-300x200.png" width="300">
+
 - Suction Pump  
-![Suction Pump](https://static.elephantrobotics.com/wp-content/uploads/2024/01/4.-myArmSuction-Pump-2.0_1-1536x1024.png)
+<img src="https://static.elephantrobotics.com/wp-content/uploads/2024/01/4.-myArmSuction-Pump-2.0_1-1536x1024.png" width="300">
 
 
 ---
