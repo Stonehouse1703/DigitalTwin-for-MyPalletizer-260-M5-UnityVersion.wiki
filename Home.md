@@ -22,7 +22,7 @@ The goal is to provide a **simple and consistent workflow** between simulation a
 
 Guides on how to use the simulation environment.
 
-* Setup and installation
+* [Setup and installation](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Setup-and-installation)
 * Running the simulation
 * Connecting Python control
 
