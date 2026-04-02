@@ -133,16 +133,3 @@ This means:
 - objects are attached programmatically
 - no full physical grasping is simulated
 
----
-
-## Summary
-
-The Unity side of the simulation is divided into:
-
-- robot control
-- tool handling
-- world management
-- object interaction
-- communication via UDP
-
-This modular structure makes the system easier to extend and maintain.
