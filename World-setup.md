@@ -6,7 +6,7 @@ The world can be controlled via the `World` class using UDP communication.
 
 ---
 
-## 1. Initialization
+## Initialization
 
 Create a world instance:
 
@@ -24,7 +24,7 @@ world = World(ip="127.0.0.1", udp_port=5006)
 
 ---
 
-## 2. Spawn Objects
+## Spawn Objects
 
 You can spawn objects such as boxes, spheres, and cylinders.
 
@@ -47,7 +47,7 @@ world.spawn(box)
 
 ---
 
-## 3. Object Types
+## Object Types
 
 Available object types:
 
@@ -72,7 +72,7 @@ world.spawn(sphere)
 
 ---
 
-## 4. Delete Objects
+## Delete Objects
 
 Remove a specific object:
 
@@ -82,7 +82,7 @@ world.delete("box_1")
 
 ---
 
-## 5. Clear World
+## Clear World
 
 Remove all objects:
 
@@ -92,7 +92,7 @@ world.clear()
 
 ---
 
-## 6. Presets
+## Presets
 
 You can load predefined scenes.
 
@@ -110,7 +110,7 @@ Available presets include:
 
 ---
 
-## 7. Full Example
+## Full Example
 
 ```python
 from mypalletizer import World, Box
@@ -131,7 +131,7 @@ world.spawn(box)
 
 ---
 
-## 8. Notes
+## Notes
 
 - Object names must be unique
 - Position, rotation, scale must have exactly 3 values
