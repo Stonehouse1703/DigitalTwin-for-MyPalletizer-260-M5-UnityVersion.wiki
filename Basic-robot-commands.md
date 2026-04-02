@@ -47,6 +47,16 @@ robot = Robot(
 ```
 
 ---
+## Joint Limits
+
+The following table shows the valid angle ranges for each joint:
+
+| Joint ID | Min (°) | Max (°) |
+|----------|--------|--------|
+| 1        | -162   | 162    |
+| 2        | -2     | 90     |
+| 3        | -92    | 60     |
+| 4        | -180   | 180    |
 
 ## Joint Movement
 
