@@ -104,7 +104,6 @@ world.load_preset("three_blocks")
 
 Available presets include:
 
-- empty
 - three_blocks
 - pick_and_place_basic
 - sorting_task
