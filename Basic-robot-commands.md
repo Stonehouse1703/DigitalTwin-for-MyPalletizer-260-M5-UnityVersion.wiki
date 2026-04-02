@@ -12,7 +12,7 @@ robot = Robot(mode=RobotMode.VIRTUAL)
 
 ---
 
-## 1. Robot Initialization
+## Robot Initialization
 
 ### `Robot(mode, port=None, ip="127.0.0.1", udp_port=5005, baudrate=115200)`
 
@@ -48,7 +48,7 @@ robot = Robot(
 
 ---
 
-## 2. Joint Movement
+## Joint Movement
 
 ### `send_angles(j1, j2, j3, j4, speed=40)`
 
@@ -102,7 +102,7 @@ robot.sync_move_joints(-90, 35, 0, 0, 20)
 
 ---
 
-## 3. Robot State
+## Robot State
 
 ### `get_angles()`
 
@@ -118,7 +118,7 @@ print(angles)
 
 ---
 
-## 4. LED Control
+## LED Control
 
 ### `set_color(r, g, b)`
 
@@ -136,7 +136,7 @@ robot.set_color(255, 0, 0)
 
 ---
 
-## 5. Timing
+## Timing
 
 ### `sleep(seconds)`
 
@@ -152,7 +152,7 @@ robot.sleep(2)
 
 ---
 
-## 6. End Effector Selection
+## End Effector Selection
 
 ### `set_end_effector(tool)`
 
@@ -174,7 +174,7 @@ robot.set_end_effector("pump")
 
 ---
 
-## 7. Gripper Control
+## Gripper Control
 
 ### `set_gripper_state(flag, speed, _type_1=1)`
 
@@ -196,7 +196,7 @@ robot.set_gripper_state(0, 50)   # open
 
 ---
 
-## 8. Suction Pump Control
+## Suction Pump Control
 
 ### `pump_on()`
 
@@ -224,7 +224,7 @@ robot.pump_off()
 
 ---
 
-## 9. Close Connection
+## Close Connection
 
 ### `close()`
 
@@ -238,7 +238,7 @@ robot.close()
 
 ---
 
-## 10. Full Example
+## Full Example
 
 ```python
 from mypalletizer import Robot, RobotMode
