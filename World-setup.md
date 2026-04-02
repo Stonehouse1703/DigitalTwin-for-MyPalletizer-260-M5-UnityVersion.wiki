@@ -96,12 +96,6 @@ world.clear()
 
 You can load predefined scenes.
 
-### List available presets
-
-```python
-world.list_presets()
-```
-
 ### Load preset
 
 ```python
