@@ -35,7 +35,6 @@ How to control and interact with the robot.
 
 * [Basic robot commands](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-UnityVersion/wiki/Basic-robot-commands)
 * [Gripper and suction pump](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-UnityVersion/wiki/Gripper-and-suction-pump)
-* Example workflows
 
 ---
 
@@ -55,7 +54,6 @@ Information about extending and modifying the system.
 
 * [Unity components](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Unity-components)
 * [Communication (UDP)](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Communication-(UDP))
-* Adding new features
 
 ---
 
