@@ -95,3 +95,73 @@ robot.set_end_effector("pump")
 robot.pump_on()
 ```
 
+
+## How It Works (Simulation Model)
+
+In the simulation, the gripper and suction pump do not use real physics.
+
+Instead, a simplified interaction model is used.
+
+---
+
+### Gripper
+
+The gripper uses a **single interaction point** (attach point).
+
+- This point is located between the gripper fingers  
+- When an object enters this area, it can be "picked up"  
+- The object is then attached to the robot  
+
+There is:
+
+- no real force simulation  
+- no finger collision  
+- no grip strength calculation  
+
+---
+
+### Suction Pump
+
+The suction pump uses a similar approach:
+
+- A **suction point** is defined  
+- If an object is within this point, it is attached  
+
+The pump does not simulate:
+
+- vacuum physics  
+- air pressure  
+- surface conditions  
+
+---
+
+### Interaction Logic
+
+For both tools:
+
+- The system checks if an object is inside a defined area  
+- If yes → the object is attached to the robot  
+- If no → nothing happens  
+
+This makes the interaction:
+
+- simple  
+- fast  
+- predictable  
+
+---
+
+### Important Limitation
+
+There is **no validation** whether a grasp would work in reality.
+
+This means:
+
+- objects will not slip  
+- no failed grasps  
+- no force-based interaction  
+
+The simulation only checks:
+
+> "Is an object at the interaction point?"
+
