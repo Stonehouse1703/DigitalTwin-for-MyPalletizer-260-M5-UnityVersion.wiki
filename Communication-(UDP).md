@@ -149,12 +149,3 @@ In practice, this is acceptable for:
 
 - simulation  
 - rapid prototyping  
-
----
-
-## Summary
-
-- Communication uses UDP  
-- Messages are JSON-based  
-- Python sends commands, Unity executes them  
-- Simple, fast, but not guaranteed delivery
