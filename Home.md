@@ -18,6 +18,30 @@ The goal is to provide a **simple and consistent workflow** between simulation a
 
 ---
 
+## ⚠️ Robot-Specific Notes & Known Issues
+
+The following points describe important real-world behavior of the MyPalletizer 260 M5 that must be considered when working with the system:
+
+- **Positioning Accuracy**  
+  The robot is not perfectly precise and has a positioning tolerance of approximately **±1 mm**.  
+  This should be considered when performing precise pick-and-place operations.
+
+- **Manual Activation Requirement**  
+  In some cases, the robot does not respond to commands immediately.  
+  Pressing the **display on the robot** may be required to activate or wake up the system.
+
+- **Idle Movement Behavior**  
+  When the robot is idle, it may exhibit slight unintended movements (e.g., small vertical drifting).  
+  This behavior is hardware-related and does not originate from the simulation.
+
+- **Command Execution Delay**  
+  It is necessary to wait approximately **1 second after each command execution**.  
+  Sending commands too quickly can result in unexpected or incorrect behavior.
+
+  This issue is likely caused by a **known manufacturer-side limitation/bug**, which has also been reported by other users and was not resolved within this project.
+
+---
+
 ## Tutorials
 
 Guides on how to use the simulation environment.
