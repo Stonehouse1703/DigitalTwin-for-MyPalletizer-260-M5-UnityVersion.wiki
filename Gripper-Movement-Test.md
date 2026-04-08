@@ -1,7 +1,7 @@
 # Objective
 Verify that the real robot and the simulation move consistently and that the robot reaches the correct target positions.
 
-![TestVideo](https://youtube.com/shorts/iV5ALlqOI7k?feature=share)
+[TestVideo](https://youtube.com/shorts/iV5ALlqOI7k?feature=share)
 
 # Test Setup
 - Simulation environment running
