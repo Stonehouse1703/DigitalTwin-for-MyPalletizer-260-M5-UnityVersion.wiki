@@ -47,8 +47,6 @@ The following points describe important real-world behavior of the MyPalletizer 
 Guides on how to use the simulation environment.
 
 * [Setup and installation](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Setup-and-installation)
-* Running the simulation
-* Connecting Python control
 
 
 ---
