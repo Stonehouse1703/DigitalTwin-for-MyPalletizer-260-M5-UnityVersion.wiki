@@ -56,6 +56,12 @@ Information about extending and modifying the system.
 * [Communication (UDP)](https://github.com/Stonehouse1703/DigitalTwin-for-MyPalletizer-260-M5-UnityVersion/wiki/Communication-(UDP))
 
 ---
+## Tests
+
+This simulation includes both unit tests and manual system tests.
+
+* [System tests]()
+---
 
 ## Research & Applications
 
