@@ -2,7 +2,7 @@
 Verify that the robot can move to the correct positions, pick up a component with the gripper, transport it, and place it at the target location.  
 The test also verifies that the simulation and the real robot behave consistently during the pick-and-place process.
 
-!(Video)[https://youtu.be/DaMHTelOzfI]
+[Video](https://youtu.be/DaMHTelOzfI)
 
 # Test Setup
 - Simulation environment running
